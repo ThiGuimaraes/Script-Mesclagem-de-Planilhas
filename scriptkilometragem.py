@@ -3,7 +3,7 @@ import os
 import re
 
 
-pasta = r'C:\Users\thiago.guimaraes\OneDrive - SLC Máquinas LTDA\Área de Trabalho\Python Projetos\Script Manipulação Excel\Arquivos'
+pasta = *link privado*
 
 
 arquivos = [f for f in os.listdir(pasta) if f.endswith('.xlsx')]
@@ -49,3 +49,4 @@ if lista_dfs:
     print("✅ Arquivo fHodometroPlaca.xlsx salvo com sucesso!")
 else:
     print("⚠️ Nenhum arquivo lido com sucesso.")
+
